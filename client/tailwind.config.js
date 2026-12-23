@@ -1,0 +1,1 @@
+export default { darkMode: 'class', content: ['./index.html', './src/**/*.{ts,tsx}'], theme: { extend: { fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }, colors: { ink: '#0b1020', panel: '#12172e', accent: '#6d6df2', mint: '#14b8a6' } } }, plugins: [] };
